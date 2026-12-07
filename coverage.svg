@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="387" viewBox="0 0 880 387" role="img" aria-label="LeetCode coverage: 44 of 4133 problems solved">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="387" viewBox="0 0 880 387" role="img" aria-label="LeetCode coverage: 44 of 4137 problems solved">
 <style>
   .bg{fill:#0d1117}.tx{fill:#e6edf3}.dim{fill:#7d8590}.none{fill:#21262d}
   .e{fill:#3fb950}.m{fill:#d29922}.h{fill:#f85149}
 </style>
 <rect width="880" height="387" class="bg"/>
 <text x="20" y="24" class="tx" font-size="11" font-family="ui-monospace,monospace">Easy</text>
-<text x="860" y="24" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">29/978</text>
+<text x="860" y="24" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">29/979</text>
 <rect x="20" y="32" width="5" height="5" rx="1.25" class="e"/>
 <rect x="27" y="32" width="5" height="5" rx="1.25" class="e"/>
 <rect x="34" y="32" width="5" height="5" rx="1.25" class="e"/>
@@ -984,8 +984,9 @@
 <rect x="237" y="88" width="5" height="5" rx="1.25" class="none"/>
 <rect x="244" y="88" width="5" height="5" rx="1.25" class="none"/>
 <rect x="251" y="88" width="5" height="5" rx="1.25" class="none"/>
+<rect x="258" y="88" width="5" height="5" rx="1.25" class="none"/>
 <text x="20" y="113" class="tx" font-size="11" font-family="ui-monospace,monospace">Medium</text>
-<text x="860" y="113" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">15/2158</text>
+<text x="860" y="113" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">15/2160</text>
 <rect x="20" y="121" width="5" height="5" rx="1.25" class="m"/>
 <rect x="27" y="121" width="5" height="5" rx="1.25" class="m"/>
 <rect x="34" y="121" width="5" height="5" rx="1.25" class="m"/>
@@ -3144,8 +3145,10 @@
 <rect x="237" y="247" width="5" height="5" rx="1.25" class="none"/>
 <rect x="244" y="247" width="5" height="5" rx="1.25" class="none"/>
 <rect x="251" y="247" width="5" height="5" rx="1.25" class="none"/>
+<rect x="258" y="247" width="5" height="5" rx="1.25" class="none"/>
+<rect x="265" y="247" width="5" height="5" rx="1.25" class="none"/>
 <text x="20" y="272" class="tx" font-size="11" font-family="ui-monospace,monospace">Hard</text>
-<text x="860" y="272" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">0/997</text>
+<text x="860" y="272" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">0/998</text>
 <rect x="20" y="280" width="5" height="5" rx="1.25" class="none"/>
 <rect x="27" y="280" width="5" height="5" rx="1.25" class="none"/>
 <rect x="34" y="280" width="5" height="5" rx="1.25" class="none"/>
@@ -4143,5 +4146,6 @@
 <rect x="370" y="336" width="5" height="5" rx="1.25" class="none"/>
 <rect x="377" y="336" width="5" height="5" rx="1.25" class="none"/>
 <rect x="384" y="336" width="5" height="5" rx="1.25" class="none"/>
-<text x="20" y="363" class="dim" font-size="11" font-family="ui-monospace,monospace">44 of 4133 problems solved on LeetCode</text>
+<rect x="391" y="336" width="5" height="5" rx="1.25" class="none"/>
+<text x="20" y="363" class="dim" font-size="11" font-family="ui-monospace,monospace">44 of 4137 problems solved on LeetCode</text>
 </svg>
