@@ -206,7 +206,7 @@ def generate_readme(problems, counts):
     lines = [
         "# LeetCode",
         "",
-        "My algorithms and data structures practice from [LeetCode](https://leetcode.com). Every solution here was written by hand.",
+        "Python solutions to [LeetCode](https://leetcode.com/) problems, with the most recent submissions first.",
         "",
         " · ".join(
             [
@@ -231,11 +231,7 @@ def generate_readme(problems, counts):
         "",
         "![Coverage](./coverage.svg)",
         "",
-        "_Portfolio updates automatically when new solutions are committed. GitHub Actions regenerates the progress grid and README._",
-        "",
-        "## How I practice",
-        "",
-        "For each problem, I first try to get a correct solution on my own, even if it is not optimal. Then I review the editorial or alternative approaches, reimplement a cleaner or more efficient solution, and compare **time and space complexity** to understand exactly why the optimized approach is better.",
+        "[Binary search in a rotated array](problems/medium/search_in_rotated_sorted_array/solution.py) · [Prefix and suffix products](problems/medium/product_of_array_except_self/solution.py) · [Monotonic stack](problems/medium/sum_of_subarray_minimums/solution.py)",
         "",
         "## Problems",
         "",
